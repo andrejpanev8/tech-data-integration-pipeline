@@ -1,0 +1,9 @@
+# IDE and editor folders
+.idea/
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+scraper_env/
