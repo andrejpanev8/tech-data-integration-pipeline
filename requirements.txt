@@ -1,0 +1,16 @@
+beautifulsoup4
+requests
+selenium
+webdriver-manager
+lxml
+rdflib
+pandas
+numpy
+sentence-transformers
+scikit-learn
+networkx
+tqdm
+rapidfuzz
+linktransformer
+hf_xet
+faiss-cpu
